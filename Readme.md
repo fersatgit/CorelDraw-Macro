@@ -44,3 +44,9 @@
 <tr><td align=center><img src=Readme\0.svg><td align=center><img src=Readme\1.svg>
 <tr><td align=center><img src=Readme\2.svg><td align=center><img src=Readme\3.svg>
 </table></details>
+<p><details><summary><img src=Underfold\1.ico> <h2>Underfold</h2><br>Создание припусков и меток для подворота виниловой плёнки и холстов</summary><p>
+<b>Версия CorelDraw:</b> X8 и выше<br>
+<h3>Порядок работы</h3><ol>
+<li>Выделить растровый объект (поддерживаются растры в RGB, CMYK, Lab и оттенках серого)
+<li>Запустить макрос (Underfold.Start), указать ширину подворота в миллиметрах и нажать Ok.</ol>
+<img src=Readme\0.webp><p></details>
