@@ -16,6 +16,10 @@
 <img src=Readme\2.png><p>
 Цветопроба создаётся в центре экрана, размер квадрата 50x50 мм. Существует похожий <a href=https://forum.rudtp.ru/threads/coreldraw-makros-analog-color-chart-iz-rasterlink.82638/post-1438863>похожий макрос</a> для построения таблицы по 4 цветам.
 </details>
+<p><details><summary><img src=ColorScan\1.ico> <h2>ColorScan</h2><br>Построение списка используемых цветов, выделение объектов по цвету. Аналог макроса <a href=https://macromonster.com/product/mikes-colorscan>Mike’s Colorscan</a>.</summary><p>
+<b>Версия CorelDraw:</b> X3 и выше<br>
+<img src=Readme\8.png><p>
+</details>  
 <p><details><summary><img src=Marks\1.ico> <h2>Marks</h2><br>Расстановка меток для плоттерной или ручной резки.</summary><p>
 <b>Версия CorelDraw:</b> X3 и выше<p>
 <img src=Readme\6.png><p><img src=Readme\7.png>
